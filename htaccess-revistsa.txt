@@ -2,24 +2,14 @@
    <IfModule mod_headers> Header set Access-Control-Allow-Origin "*" </IfModule> 
 </FilesMatch>
 
-
-
-# <IfModule mod_rewrite.c>
-#    RewriteEngine on
-#   RewriteCond %{REQUEST_FILENAME} !-d
-#   RewriteCond %{REQUEST_FILENAME} !-f
-#   RewriteRule ^(.*)$ index.php/$1 [QSA,L]
-# </IfModule>
-
 RewriteEngine On
 RewriteBase /
 
-# Redirect www.revista.constructo.com.br to revista.constructo.com.br
+# Redirect www ke non-www (sudah saya ubah ke https)
 RewriteCond %{HTTP_HOST} ^www\.(.*)$ [NC]
-RewriteRule ^(.*)$ http://%1/$1 [R=301,L]
+RewriteRule ^(.*)$ https://%1/$1 [R=301,L]
 
-# Remove index.php
-RewriteCond %{SERVER_NAME} ^revista.constructo.com.br
+# Remove index.php (tapi biarkan file & folder yang benar-benar ada)
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteRule ^(.*)$ index.php/$1 [L]
